@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atividade - Tabelas HTML</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 25px;
+        background-color: white;
+      }
+
+      p {
+        font-size: 13px;
+        margin: 3px 0;
+      }
+      h3 {
+        font-size: 14px;
+        margin: 30px 0 7px 0;
+      }
+
+      table {
+        border-collapse: collapse;
+      }
+      td,
+      th {
+        border: 1px solid #999;
+        padding: 7px 12px;
+        text-align: center;
+        font-size: 13px;
+      }
+
+      /* tabela 1 */
+      #t1 {
+        width: 680px;
+      }
+      #t1 .topo {
+        background-color: #4472c4;
+        color: white;
+        font-weight: bold;
+      }
+      #t1 .periodo {
+        background-color: #4472c4;
+        color: white;
+        font-weight: bold;
+        text-align: left;
+      }
+      #t1 .cheio {
+        background-color: #ddebf7;
+        text-align: left;
+      }
+      #t1 .vazio {
+        background-color: #f2f2f2;
+        color: #aaa;
+      }
+
+      /* tabela 2 */
+      #t2 {
+        width: 720px;
+      }
+      #t2 .header {
+        background-color: #4472c4;
+        color: white;
+        font-weight: bold;
+        font-size: 15px;
+      }
+      #t2 .infobar {
+        background-color: #f2f2f2;
+        font-size: 11px;
+        text-align: left;
+      }
+      #t2 .colhead {
+        background-color: #4472c4;
+        color: white;
+        font-weight: bold;
+        font-size: 12px;
+      }
+      #t2 .hora {
+        background-color: #ddebf7;
+        font-size: 11px;
+        white-space: nowrap;
+        vertical-align: middle;
+        font-weight: bold;
+      }
+      #t2 .aula {
+        background-color: white;
+        font-size: 12px;
+        text-align: left;
+        vertical-align: middle;
+        padding: 8px 10px;
+        line-height: 1.5;
+      }
+      #t2 .intervalo {
+        background-color: #d9d9d9;
+        font-size: 11px;
+        font-weight: bold;
+      }
+      #t2 .rodape {
+        background-color: white;
+        font-size: 11px;
+        font-weight: bold;
+        text-align: left;
+        color: #4472c4;
+      }
+      #t2 .rodape-sub {
+        background-color: white;
+        font-size: 10px;
+        text-align: left;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <p><strong>Aluno:</strong> Patrick Venancio</p>
+    <p><strong>Email:</strong> patrickvenancio@edu.unifill.br</p>
+    <p>
+      <strong>Curso:</strong> Engenharia de Software &nbsp;|&nbsp;
+      <strong>Turma:</strong> ENSW-72 &nbsp;|&nbsp;
+      <strong>Turno:</strong> Noturno
+    </p>
+
+    <h3>Tabela 1 - Minha rotina semanal</h3>
+
+    <table id="t1">
+      <tr>
+        <td class="topo"></td>
+        <th class="topo">DOM</th>
+        <th class="topo">SEG</th>
+        <th class="topo">TER</th>
+        <th class="topo">QUA</th>
+        <th class="topo">QUI</th>
+        <th class="topo">SEX</th>
+        <th class="topo">SAB</th>
+      </tr>
+      <tr>
+        <td class="periodo">MANHA</td>
+        <td class="cheio">Dormir ate tarde</td>
+        <td class="cheio">Trabalho</td>
+        <td class="cheio">Trabalho</td>
+        <td class="cheio">Trabalho</td>
+        <td class="cheio">Trabalho</td>
+        <td class="cheio">Trabalho</td>
+        <td class="cheio">Mercado / compras</td>
+      </tr>
+      <tr>
+        <td class="periodo">TARDE</td>
+        <td class="cheio">Academia</td>
+        <td class="cheio">Trabalho / Estagio</td>
+        <td class="cheio">Trabalho / Estagio</td>
+        <td class="cheio">Trabalho / Estagio</td>
+        <td class="cheio">Trabalho / Estagio</td>
+        <td class="cheio">Trabalho / Estagio</td>
+        <td class="cheio">Academia</td>
+      </tr>
+      <tr>
+        <td class="periodo">NOITE</td>
+        <td class="cheio">Serie / filmes</td>
+        <td class="cheio">Faculdade 19h-22h15</td>
+        <td class="cheio">Faculdade 19h-22h15</td>
+        <td class="cheio">Faculdade 19h-22h15</td>
+        <td class="cheio">Faculdade 19h-22h15</td>
+        <td class="cheio">Sair com amigos</td>
+        <td class="cheio">Descanso / jogos</td>
+      </tr>
+    </table>
+
+    <h3>Tabela 2 - Horario de Aulas - UniFil</h3>
+
+    <table id="t2">
+      <tr>
+        <td class="header" style="text-align: left; padding-left: 10px">
+          &#9650;UniFil
+        </td>
+        <th class="header" colspan="5">ENGENHARIA DE SOFTWARE</th>
+      </tr>
+      <tr>
+        <th class="colhead">ENSW</th>
+        <th class="colhead">SEGUNDA</th>
+        <th class="colhead">TERCA</th>
+        <th class="colhead">QUARTA</th>
+        <th class="colhead">QUINTA</th>
+        <th class="colhead">SEXTA</th>
+      </tr>
+      <tr>
+        <td class="hora">19h00 - 20h30</td>
+        <td class="aula">Processo e Desenvolvimento de Software</td>
+        <td class="aula">Algoritmos e Estrutura de Dados: Arvores</td>
+        <td class="aula">Algoritmos e Estrutura de Dados: Arvores</td>
+        <td class="aula">
+          Desenvolvimento Web: Introducao ao HTML, CSS e Javascript
+        </td>
+        <td class="aula">Arduino e Node</td>
+      </tr>
+      <tr>
+        <td class="intervalo">20h30 - 20h45</td>
+        <td class="intervalo">INTERVALO</td>
+        <td class="intervalo">INTERVALO</td>
+        <td class="intervalo">INTERVALO</td>
+        <td class="intervalo">INTERVALO</td>
+        <td class="intervalo">-</td>
+      </tr>
+      <tr>
+        <td class="hora">20h45 - 22h15</td>
+        <td class="aula">
+          Desenvolvimento Web: Introducao ao HTML, CSS e Javascript
+        </td>
+        <td class="aula">Introducao a Banco de Dados: SQL Basico</td>
+        <td class="aula">Introducao a Banco de Dados: SQL Basico</td>
+        <td class="aula">Projeto Interdisciplinar III: PI VI</td>
+        <td
+          class="vazio"
+          style="background-color: #f2f2f2; color: #aaa; font-size: 12px"
+        >
+          -
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
